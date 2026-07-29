@@ -1,0 +1,37 @@
+{
+  "name": "idea-atlas",
+  "type": "module",
+  "version": "0.1.0",
+  "private": true,
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview",
+    "astro": "astro",
+    "validate-content": "tsx scripts/validate-content.ts",
+    "new-journey": "tsx scripts/new-journey.ts",
+    "check-js-budget": "node scripts/check-js-budget.mjs",
+    "build:check": "npm run validate-content && astro build && node scripts/check-js-budget.mjs"
+  },
+  "dependencies": {
+    "@astrojs/rss": "^4.0.12",
+    "@astrojs/sitemap": "^3.4.1",
+    "@fontsource-variable/fraunces": "^5.2.5",
+    "@fontsource-variable/newsreader": "^5.2.6",
+    "@fontsource/ibm-plex-mono": "^5.2.5",
+    "@tailwindcss/vite": "^4.1.11",
+    "astro": "^5.12.0",
+    "gsap": "^3.13.0",
+    "satori": "^0.15.2",
+    "sharp": "^0.34.2",
+    "tailwindcss": "^4.1.11",
+    "zod": "^3.25.76"
+  },
+  "devDependencies": {
+    "tsx": "^4.20.3",
+    "typescript": "^5.8.3"
+  }
+}

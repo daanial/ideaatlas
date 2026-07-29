@@ -1,0 +1,151 @@
+{
+  "slug": "why-we-dream-at-night",
+  "question": "Why do we dream at night?",
+  "title": "Night Shift Mind",
+  "dek": "Dreaming looks idle from the outside. Inside the sleeping brain, memory and emotion keep working.",
+  "collection": "mind",
+  "tags": [
+    "sleep",
+    "brain",
+    "memory"
+  ],
+  "readingMinutes": 5,
+  "status": "published",
+  "publishedAt": "2026-08-07",
+  "accent": "#4E7A6E",
+  "hero": {
+    "src": "/plates/dreams/hero.svg",
+    "alt": "Sleeping figure with abstract night motifs on bone paper",
+    "credit": "Idea Atlas plate"
+  },
+  "stops": [
+    {
+      "id": "rem",
+      "kicker": "Sleep science",
+      "title": "A stage with darting eyes",
+      "body": "REM sleep brings rapid eye movements, vivid dreaming for many people, and a body that is largely paralysed. It is one stage among several, not the whole night. This matters because popular stories often skip the awkward middle. The evidence is uneven, and the timeline is longer than the anecdote suggests. What looks like a single invention is usually a chain of small shifts. Readers deserve that friction, not a cleaner myth. The thread continues",
+      "media": {
+        "type": "image",
+        "src": "/plates/dreams/01.svg",
+        "alt": "Sleep stage trace with REM highlighted"
+      },
+      "layout": "split",
+      "confidence": "established",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "id": "memory",
+      "kicker": "Neuroscience",
+      "title": "Replay after the day",
+      "body": "Sleep helps consolidate memories. Dreaming may be related to that replay \u2014 though correlation is easier than a single neat function. This matters because popular stories often skip the awkward middle. The evidence is uneven, and the timeline is longer than the anecdote suggests. What looks like a single invention is usually a chain of small shifts. Readers deserve that friction, not a cleaner myth. The thread continues only when we keep the doubt in",
+      "media": {
+        "type": "image",
+        "src": "/plates/dreams/02.svg",
+        "alt": "Daytime scenes dissolving into night patterns"
+      },
+      "layout": "split",
+      "confidence": "debated",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    {
+      "id": "emotion",
+      "kicker": "Affect",
+      "title": "Feelings get re-filed",
+      "body": "Some research ties dreaming to emotional processing. Night narratives can be strange precisely because they are not daytime logic. This matters because popular stories often skip the awkward middle. The evidence is uneven, and the timeline is longer than the anecdote suggests. What looks like a single invention is usually a chain of small shifts. Readers deserve that friction, not a cleaner myth. The thread continues only when we keep the doubt in view. This",
+      "media": {
+        "type": "image",
+        "src": "/plates/dreams/03.svg",
+        "alt": "Fragmented faces and weather in a night sky"
+      },
+      "layout": "split",
+      "confidence": "debated",
+      "sourceIds": [
+        "s2"
+      ]
+    },
+    {
+      "id": "freud",
+      "kicker": "History of ideas",
+      "title": "The dream as message",
+      "body": "Freud made dreams a cultural object: wish, censorship, interpretation. Later science disputed his model while keeping the fascination he popularised. This matters because popular stories often skip the awkward middle. The evidence is uneven, and the timeline is longer than the anecdote suggests. What looks like a single invention is usually a chain of small shifts. Readers deserve that friction, not a cleaner myth. The thread continues only when we keep the doubt in view.",
+      "media": {
+        "type": "image",
+        "src": "/plates/dreams/04.svg",
+        "alt": "Couch and notebook in a dim consulting room"
+      },
+      "layout": "split",
+      "confidence": "legend",
+      "sourceIds": [
+        "s3"
+      ]
+    },
+    {
+      "id": "across",
+      "kicker": "Cultures",
+      "title": "Not only a lab story",
+      "body": "Societies have treated dreams as omen, diagnosis, art and noise. The lab explanation sits beside those older practices rather than erasing them. This matters because popular stories often skip the awkward middle. The evidence is uneven, and the timeline is longer than the anecdote suggests. What looks like a single invention is usually a chain of small shifts. Readers deserve that friction, not a cleaner myth. The thread continues only when we keep the doubt",
+      "media": {
+        "type": "image",
+        "src": "/plates/dreams/05.svg",
+        "alt": "Dream incubation shrine and modern EEG headset"
+      },
+      "layout": "split",
+      "confidence": "established",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "id": "still",
+      "kicker": "Open question",
+      "title": "We still do not fully know",
+      "body": "Honest summaries admit plurality: memory, emotion, threat simulation, side-effect of sleep physiology. The night shift is real; the job description is unfinished. This matters because popular stories often skip the awkward middle. The evidence is uneven, and the timeline is longer than the anecdote suggests. What looks like a single invention is usually a chain of small shifts. Readers deserve that friction, not a cleaner myth. The thread continues only when we keep the doubt",
+      "media": {
+        "type": "image",
+        "src": "/plates/dreams/06.svg",
+        "alt": "Question mark formed by a constellation"
+      },
+      "layout": "split",
+      "confidence": "established",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "kind": "book",
+      "author": "Walker, Matthew",
+      "title": "Why We Sleep",
+      "year": 2017,
+      "publisher": "Scribner"
+    },
+    {
+      "id": "s2",
+      "kind": "book",
+      "author": "Stickgold, Robert",
+      "title": "When Brains Dream",
+      "year": 2021,
+      "publisher": "W. W. Norton"
+    },
+    {
+      "id": "s3",
+      "kind": "book",
+      "author": "Freud, Sigmund",
+      "title": "The Interpretation of Dreams",
+      "year": 1900,
+      "publisher": "Franz Deuticke"
+    }
+  ],
+  "related": [
+    "why-zero-changed-math",
+    "how-glass-became-clear"
+  ]
+}

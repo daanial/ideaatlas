@@ -1,0 +1,15 @@
+---
+interface Props {
+  src: string;
+  alt: string;
+  caption?: string;
+  plate?: boolean;
+}
+const { src, alt, caption, plate = true } = Astro.props;
+---
+<figure class={plate ? "plate m-0" : "m-0"}>
+  <img src={src} alt={alt} width="1200" height="900" loading="lazy" decoding="async" />
+  {caption && (
+    <figcaption class="kicker mt-2 px-1">{caption}</figcaption>
+  )}
+</figure>

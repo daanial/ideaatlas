@@ -1,0 +1,283 @@
+{
+  "slug": "how-coffee-rewired-the-day",
+  "question": "Why does the modern workday run on coffee?",
+  "title": "The Wakeful Drink",
+  "dek": "A stimulant adopted by mystics to stay awake for prayer became the fuel of offices, empires and plantations.",
+  "collection": "history",
+  "tags": [
+    "trade",
+    "ritual",
+    "labour",
+    "colonialism"
+  ],
+  "readingMinutes": 6,
+  "status": "published",
+  "publishedAt": "2026-08-01",
+  "accent": "#9C3B22",
+  "hero": {
+    "src": "/plates/coffee/hero.svg",
+    "alt": "Lithographic plate of a coffee branch with ripe cherries beside a long-handled brass roasting pan",
+    "credit": "Idea Atlas plate, after 19th-century botanical lithography"
+  },
+  "stops": [
+    {
+      "id": "the-dancing-goats",
+      "kicker": "Ethiopia, undated",
+      "title": "The goats that would not sleep",
+      "body": "The story everyone tells starts with a goatherd named Kaldi, who noticed his animals leaping about after eating the red cherries of a certain shrub. It is a good story. It is also almost certainly a fabrication: it first appears in print in Rome in 1671, in a treatise by the Maronite scholar Antoine Faustus Nairon, more than two centuries after people were demonstrably already drinking coffee. Kaldi tells us nothing about coffee and a great deal about how Europeans liked their origins: pastoral, accidental, innocent.",
+      "media": {
+        "type": "image",
+        "src": "/plates/coffee/01-kaldi.svg",
+        "alt": "Goats leaping among low shrubs on a highland slope, drawn in hatched lithographic line"
+      },
+      "layout": "split",
+      "confidence": "legend",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    {
+      "id": "yemen-first",
+      "kicker": "Yemen, c. 1450",
+      "title": "The first reliable cup",
+      "body": "The plant is Ethiopian. The drink is Yemeni. The earliest credible evidence of coffee being brewed and drunk comes from the Sufi communities of fifteenth-century Yemen, where it moved through the port of Mocha. Before that we have plants and no cups. This gap matters, because almost every popular account collapses the two, treating the botanical origin and the culinary invention as one event. They are separated by an unknown number of centuries and by a border.",
+      "media": {
+        "type": "image",
+        "src": "/plates/coffee/02-mocha.svg",
+        "alt": "Terraced highland coffee gardens above a Red Sea port with lateen-rigged trading vessels"
+      },
+      "layout": "split",
+      "confidence": "established",
+      "sourceIds": [
+        "s3"
+      ]
+    },
+    {
+      "id": "dhikr",
+      "kicker": "Aden and Mocha",
+      "title": "A drink for staying awake with God",
+      "body": "Coffee entered history as a religious technology. Sufi orders drank it during dhikr, the night-long ceremonies of repeated remembrance, precisely because it postponed sleep. The Arabic qahwa had previously named wine; applying it to the new drink was itself an argument about what kind of thing this was. Every later use of coffee inherits this original one. It was adopted to extend the working hours of the devout, and it has been extending someone's working hours ever since.",
+      "media": {
+        "type": "image",
+        "src": "/plates/coffee/03-dhikr.svg",
+        "alt": "A circle of seated figures in a lamplit hall passing a shared vessel during a night ceremony"
+      },
+      "layout": "fullbleed",
+      "confidence": "established",
+      "sourceIds": [
+        "s3",
+        "s4"
+      ]
+    },
+    {
+      "id": "the-mecca-ban",
+      "kicker": "Mecca, 1511",
+      "title": "The first ban",
+      "body": "In 1511 the market inspector of Mecca, Kha'ir Beg, convened a panel of jurists and had coffee prohibited. The stated grounds were intoxication and innovation. The practical grounds were the rooms: men were gathering in them, at night, outside the mosque, and talking. The ban was overturned within two years by the sultan in Cairo. It sets the pattern for the next two centuries. Authorities almost never object to the drink. They object to the venue.",
+      "media": {
+        "type": "image",
+        "src": "/plates/coffee/04-ban.svg",
+        "alt": "Officials seated in judgement before overturned vessels in an arcaded courtyard"
+      },
+      "layout": "split",
+      "confidence": "established",
+      "sourceIds": [
+        "s3"
+      ]
+    },
+    {
+      "id": "schools-of-the-wise",
+      "kicker": "Istanbul, 1550s",
+      "title": "Schools of the wise",
+      "body": "By the middle of the sixteenth century Istanbul had coffeehouses, and Ottoman writers were calling them mekteb-i irfan, schools of knowledge. They were among the first urban spaces in the Islamic world where men of different ranks sat for hours without a religious or commercial reason to be there. The coffeehouse is the actual invention here, not the beverage. Coffee is simply the licit substance around which an unprecedented kind of room could legally form.",
+      "media": {
+        "type": "image",
+        "src": "/plates/coffee/05-istanbul.svg",
+        "alt": "A vaulted room of low benches where seated men listen to a storyteller under hanging lamps"
+      },
+      "layout": "split",
+      "confidence": "established",
+      "sourceIds": [
+        "s3",
+        "s5"
+      ]
+    },
+    {
+      "id": "penny-universities",
+      "kicker": "London, 1652",
+      "title": "The penny university",
+      "body": "London's first coffeehouse opened in St Michael's Alley in 1652, run by Pasqua Rosee, a servant from the Levant trade. Within fifty years the city had hundreds. Fellows of the Royal Society dissected specimens in them. Marine underwriters gathered at Lloyd's until the gathering became the institution. The nickname penny university described the entry price and the promise: for a penny, admission to a conversation you had no birthright to join.",
+      "media": {
+        "type": "image",
+        "src": "/plates/coffee/06-london.svg",
+        "alt": "A crowded low-ceilinged room of wigged men at long tables strewn with newspapers and pamphlets"
+      },
+      "layout": "split",
+      "confidence": "established",
+      "sourceIds": [
+        "s5",
+        "s6"
+      ]
+    },
+    {
+      "id": "did-coffee-cause-it",
+      "kicker": "The disputed link",
+      "title": "The claim this journey will not make",
+      "body": "You will often read that coffee sobered up an inebriated Europe and thereby produced the Enlightenment. It is a wonderful story and the evidence for it is thin. Brian Cowan and others have shown that beer consumption did not collapse, that coffeehouses were as associated with rumour and speculation as with reason, and that the sobriety narrative was largely built by coffeehouse proprietors advertising themselves. Coffee did not cause the Enlightenment. It furnished it with somewhere to sit.",
+      "media": {
+        "type": "image",
+        "src": "/plates/coffee/07-dispute.svg",
+        "alt": "Two facing pamphlets pinned to a board, one praising and one denouncing the new drink"
+      },
+      "layout": "quote",
+      "confidence": "debated",
+      "sourceIds": [
+        "s6",
+        "s7"
+      ]
+    },
+    {
+      "id": "the-plantation",
+      "kicker": "Saint-Domingue, 1780s",
+      "title": "What the cup cost",
+      "body": "European demand could not be met by Yemen, so Europeans took the plant. The Dutch established coffee in Java, the French in Saint-Domingue. By the 1780s that single French colony supplied a large share of the world's coffee, produced by enslaved people under conditions that killed them faster than they could be replaced. The drink that stood for free discussion in London was, in the same decades, an engine of the Atlantic slave economy. Both facts are the history of coffee.",
+      "media": {
+        "type": "image",
+        "src": "/plates/coffee/08-plantation.svg",
+        "alt": "Terraced hillside plantation rows with drying yards and a distant harbour of loading ships"
+      },
+      "layout": "fullbleed",
+      "confidence": "established",
+      "sourceIds": [
+        "s2",
+        "s8"
+      ]
+    },
+    {
+      "id": "the-break",
+      "kicker": "United States, 1952",
+      "title": "The invention of the coffee break",
+      "body": "The phrase coffee break was popularised by a 1952 advertising campaign from the Pan-American Coffee Bureau, whose slogan told workers to give themselves one. Employers adopted it because rested workers produced more, and it was written into union contracts through the 1950s. The mystics drank to stay awake for God. The clerks drank to stay awake for the firm. The chemistry is identical and the beneficiary has changed.",
+      "media": {
+        "type": "image",
+        "src": "/plates/coffee/09-break.svg",
+        "alt": "An office floor of identical desks with a wheeled urn cart between the rows"
+      },
+      "layout": "split",
+      "confidence": "established",
+      "sourceIds": [
+        "s2",
+        "s9"
+      ]
+    },
+    {
+      "id": "two-billion",
+      "kicker": "Now",
+      "title": "Two billion cups",
+      "body": "Somewhere around two billion cups are drunk each day. The pattern that began in a Yemeni prayer hall has not changed shape: a mild stimulant is used to hold back sleep so that the hours can be extended, and the extension serves whoever the hours belong to. It is worth asking, over the next one, who that is in your case.",
+      "media": {
+        "type": "image",
+        "src": "/plates/coffee/10-now.svg",
+        "alt": "A single paper cup on a desk beside a keyboard, drawn in the same hatched plate style"
+      },
+      "layout": "figure",
+      "confidence": "established",
+      "sourceIds": [
+        "s10"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "kind": "book",
+      "author": "Nairon, Antoine Faustus",
+      "title": "De saluberrima potione Cahue seu Cafe nuncupata discurscus",
+      "year": 1671,
+      "note": "Earliest printed appearance of the Kaldi legend."
+    },
+    {
+      "id": "s2",
+      "kind": "book",
+      "author": "Pendergrast, Mark",
+      "title": "Uncommon Grounds: The History of Coffee and How It Transformed Our World",
+      "year": 2010,
+      "publisher": "Basic Books",
+      "note": "General narrative history; used for the plantation and 20th-century material."
+    },
+    {
+      "id": "s3",
+      "kind": "book",
+      "author": "Hattox, Ralph S.",
+      "title": "Coffee and Coffeehouses: The Origins of a Social Beverage in the Medieval Near East",
+      "year": 1985,
+      "publisher": "University of Washington Press",
+      "note": "The standard scholarly account of Yemeni origins, Sufi use and the Mecca ban."
+    },
+    {
+      "id": "s4",
+      "kind": "paper",
+      "author": "Ukers, William H.",
+      "title": "All About Coffee",
+      "year": 1922,
+      "publisher": "Tea and Coffee Trade Journal Company",
+      "note": "Dated but useful on terminology; cross-check all claims against Hattox."
+    },
+    {
+      "id": "s5",
+      "kind": "book",
+      "author": "Ellis, Markman",
+      "title": "The Coffee House: A Cultural History",
+      "year": 2004,
+      "publisher": "Weidenfeld & Nicolson"
+    },
+    {
+      "id": "s6",
+      "kind": "book",
+      "author": "Cowan, Brian",
+      "title": "The Social Life of Coffee: The Emergence of the British Coffeehouse",
+      "year": 2005,
+      "publisher": "Yale University Press",
+      "note": "Primary source for the pushback against the coffee-caused-the-Enlightenment claim."
+    },
+    {
+      "id": "s7",
+      "kind": "article",
+      "author": "Standage, Tom",
+      "title": "A History of the World in Six Glasses",
+      "year": 2005,
+      "publisher": "Walker & Company",
+      "note": "Represents the popular causal claim this journey declines to endorse."
+    },
+    {
+      "id": "s8",
+      "kind": "book",
+      "author": "Trouillot, Michel-Rolph",
+      "title": "Silencing the Past: Power and the Production of History",
+      "year": 1995,
+      "publisher": "Beacon Press",
+      "note": "On Saint-Domingue and on which parts of this story usually go missing."
+    },
+    {
+      "id": "s9",
+      "kind": "primary",
+      "author": "Pan-American Coffee Bureau",
+      "title": "Give Yourself a Coffee-Break (advertising campaign)",
+      "year": 1952
+    },
+    {
+      "id": "s10",
+      "kind": "reference",
+      "author": "International Coffee Organization",
+      "title": "Coffee Market Report",
+      "year": 2025,
+      "url": "https://www.ico.org/",
+      "note": "Verify the current consumption figure against the latest report before publishing."
+    }
+  ],
+  "related": [
+    "why-the-week-has-seven-days",
+    "the-story-of-sugar"
+  ]
+}

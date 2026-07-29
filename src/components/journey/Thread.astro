@@ -1,0 +1,80 @@
+---
+interface StopMeta { id: string; title: string }
+interface Frame { id: string; src: string; alt: string }
+interface Props {
+  stops: StopMeta[];
+  frames: Frame[];
+  accent: string;
+}
+const { stops, frames, accent } = Astro.props;
+const payload = JSON.stringify({ stops, frames, accent });
+---
+<div
+  class="journey-thread pointer-events-none fixed top-0 bottom-0 left-3 z-20 hidden w-10 md:block"
+  aria-label="Journey thread"
+>
+  <svg class="h-full w-10" viewBox="0 0 40 1000" preserveAspectRatio="none" aria-hidden="true">
+    <path
+      data-thread-path
+      d="M20 40 V960"
+      fill="none"
+      stroke={accent}
+      stroke-width="2"
+      stroke-linecap="round"></path>
+  </svg>
+  <nav
+    class="pointer-events-auto absolute inset-y-10 left-0 flex w-10 flex-col justify-between py-2"
+    aria-label="Stops"
+  >
+    {stops.map((stop) => (
+      <button
+        type="button"
+        data-thread-node
+        title={stop.title}
+        aria-label={`Go to stop: ${stop.title}`}
+        class="mx-auto flex h-8 w-8 items-center justify-center rounded-none bg-transparent p-0"
+      >
+        <span
+          data-thread-dot
+          class="block h-2.5 w-2.5 rounded-full border border-[color:var(--accent)]"
+          style={`border-color: ${accent}; background: transparent; transition: background-color 200ms, transform 200ms;`}
+        />
+      </button>
+    ))}
+  </nav>
+</div>
+
+<div
+  class="journey-stage pointer-events-none fixed top-24 left-[max(2rem,calc(50%-36rem))] z-10 hidden h-[70svh] w-[min(52%,34rem)] md:block"
+  aria-hidden="true"
+>
+  <div class="plate relative h-full w-full overflow-hidden">
+    {frames.map((f) => (
+      <img
+        data-stage-img
+        src={f.src}
+        alt=""
+        class="absolute inset-0 h-full w-full object-contain"
+        style="opacity: 0; mix-blend-mode: multiply; filter: saturate(0.75) contrast(1.05);"
+        width="1200"
+        height="900"
+      />
+    ))}
+  </div>
+</div>
+
+<script id="journey-payload" type="application/json" set:html={payload} />
+
+<script>
+  import { initJourney } from "./engine";
+
+  const el = document.getElementById("journey-payload");
+  if (el?.textContent) {
+    const data = JSON.parse(el.textContent) as {
+      stops: { id: string; title: string }[];
+      frames: { id: string; src: string; alt: string }[];
+      accent: string;
+    };
+    initJourney(data);
+  }
+</script>

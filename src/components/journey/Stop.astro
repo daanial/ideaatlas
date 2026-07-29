@@ -1,0 +1,55 @@
+---
+import ConfidenceChip from "./ConfidenceChip.astro";
+import StopMedia from "./StopMedia.astro";
+
+interface Props {
+  id: string;
+  index: number;
+  total: number;
+  kicker: string;
+  title: string;
+  body: string;
+  confidence: "established" | "debated" | "legend";
+  sourceIds: string[];
+  media: {
+    src: string;
+    alt: string;
+    caption?: string;
+    plate?: boolean;
+  };
+  layout?: string;
+}
+
+const { id, index, total, kicker, title, body, confidence, sourceIds, media } = Astro.props;
+---
+<section
+  id={id}
+  class="journey-stop relative border-b border-muted/20 md:min-h-[100svh]"
+  data-stop-id={id}
+  data-stop-index={index}
+  aria-labelledby={`${id}-title`}
+>
+  <div class="mx-auto grid max-w-6xl gap-8 px-4 py-12 md:grid-cols-[55%_45%] md:gap-12 md:px-8 md:py-16">
+    <div class="journey-stop-media md:invisible md:pointer-events-none" data-stop-media>
+      <StopMedia src={media.src} alt={media.alt} caption={media.caption} plate={media.plate !== false} />
+    </div>
+    <div class="journey-stop-text max-w-[62ch] md:col-start-2" data-stop-text>
+      <p class="kicker mb-3">{kicker} · {index + 1}/{total}</p>
+      <h2 id={`${id}-title`} class="font-display m-0 text-3xl tracking-tight text-plate md:text-4xl">{title}</h2>
+      <div class="mt-4">
+        <ConfidenceChip confidence={confidence} />
+      </div>
+      <p class="mt-6 max-w-[62ch] text-plate/90">{body}</p>
+      <p class="kicker mt-6">
+        Sources
+        {sourceIds.map((sid) => (
+          <a
+            href={`#source-${sid}`}
+            class="ml-2 text-[color:var(--accent)] no-underline hover:underline"
+            >[{sid.replace(/^s/, "")}]</a
+          >
+        ))}
+      </p>
+    </div>
+  </div>
+</section>

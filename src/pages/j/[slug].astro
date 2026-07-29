@@ -1,0 +1,76 @@
+---
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import Stop from "../../components/journey/Stop.astro";
+import EndScreen from "../../components/journey/EndScreen.astro";
+import Thread from "../../components/journey/Thread.astro";
+import {
+  getPublishedJourneys,
+  getRelatedJourneys,
+  COLLECTION_LABELS,
+} from "../../lib/journeys";
+
+export async function getStaticPaths() {
+  const journeys = await getPublishedJourneys();
+  return journeys.map((j) => ({
+    params: { slug: j.data.slug },
+    props: { journey: j },
+  }));
+}
+
+const { journey } = Astro.props;
+const published = await getPublishedJourneys();
+const related = await getRelatedJourneys(journey.data.related, published);
+const { data } = journey;
+const stopMeta = data.stops.map((s) => ({ id: s.id, title: s.title }));
+const frames = data.stops.map((s) => ({
+  id: s.id,
+  src: s.media.src,
+  alt: s.media.alt,
+}));
+---
+
+<BaseLayout
+  title={`${data.question} — Idea Atlas`}
+  description={data.dek}
+  accent={data.accent}
+  ogImage={`/og/${data.slug}.png`}
+>
+  <article style={`--accent: ${data.accent}`}>
+    <header class="mx-auto max-w-3xl px-4 py-16 md:px-8 md:py-24">
+      <p class="kicker mb-5">
+        {COLLECTION_LABELS[data.collection]} · {data.readingMinutes} min read
+      </p>
+      <h1 class="font-display m-0 text-4xl leading-[1.1] tracking-tight text-plate md:text-5xl lg:text-6xl">
+        {data.question}
+      </h1>
+      <p class="mt-5 max-w-[62ch] text-lg text-muted">{data.dek}</p>
+      {data.hero.credit && <p class="kicker mt-10">{data.hero.credit}</p>}
+    </header>
+
+    <Thread stops={stopMeta} frames={frames} accent={data.accent} />
+
+    <div class="journey-stops relative">
+      {data.stops.map((stop, index) => (
+        <Stop
+          id={stop.id}
+          index={index}
+          total={data.stops.length}
+          kicker={stop.kicker}
+          title={stop.title}
+          body={stop.body}
+          confidence={stop.confidence}
+          sourceIds={stop.sourceIds}
+          media={stop.media}
+          layout={stop.layout}
+        />
+      ))}
+    </div>
+
+    <EndScreen
+      sources={data.sources}
+      related={related}
+      collection={data.collection}
+      collectionLabel={COLLECTION_LABELS[data.collection]}
+    />
+  </article>
+</BaseLayout>

@@ -1,0 +1,146 @@
+@import "tailwindcss";
+@import "@fontsource-variable/fraunces/wght.css";
+@import "@fontsource-variable/newsreader/wght.css";
+@import "@fontsource/ibm-plex-mono/400.css";
+@import "@fontsource/ibm-plex-mono/500.css";
+
+@theme {
+  --color-vitrine: #12100e;
+  --color-plate: #e4dccb;
+  --color-thread: #9c3b22;
+  --color-verdigris: #4e7a6e;
+  --color-brass: #c9a227;
+  --color-muted: #8a8377;
+
+  --font-display: "Fraunces Variable", Fraunces, Georgia, serif;
+  --font-body: "Newsreader Variable", Newsreader, Georgia, serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, monospace;
+}
+
+:root {
+  --vitrine: #12100e;
+  --plate: #e4dccb;
+  --thread: #9c3b22;
+  --verdigris: #4e7a6e;
+  --brass: #c9a227;
+  --muted: #8a8377;
+  --accent: var(--thread);
+}
+
+/* Base styles in @layer so Tailwind color utilities win on chrome links */
+@layer base {
+  *,
+  *::before,
+  *::after {
+    box-sizing: border-box;
+  }
+
+  html {
+    background: var(--vitrine);
+    color: var(--plate);
+    scroll-behavior: smooth;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+    *,
+    *::before,
+    *::after {
+      animation: none !important;
+      transition: none !important;
+    }
+  }
+
+  body {
+    margin: 0;
+    min-height: 100svh;
+    font-family: var(--font-body);
+    font-size: 17px;
+    line-height: 1.6;
+    background: var(--vitrine);
+    color: var(--plate);
+  }
+
+  @media (min-width: 768px) {
+    body {
+      font-size: 19px;
+      line-height: 1.65;
+    }
+  }
+
+  a {
+    color: var(--accent, var(--thread));
+  }
+
+  a:focus-visible,
+  button:focus-visible {
+    outline: 2px solid var(--thread);
+    outline-offset: 3px;
+  }
+}
+
+.font-display {
+  font-family: var(--font-display);
+  font-variation-settings: "SOFT" 30, "WONK" 1;
+}
+
+.font-mono {
+  font-family: var(--font-mono);
+}
+
+@layer components {
+  .kicker {
+    font-family: var(--font-mono);
+    font-size: 11px;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--muted);
+  }
+}
+
+.plate {
+  position: relative;
+  background: var(--plate);
+  overflow: hidden;
+}
+
+.plate img {
+  display: block;
+  width: 100%;
+  height: auto;
+  mix-blend-mode: multiply;
+  filter: saturate(0.75) contrast(1.05);
+}
+
+.plate::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background-image: url("/textures/grain.png");
+  background-size: 128px 128px;
+  opacity: 0.55;
+  mix-blend-mode: multiply;
+}
+
+/* Fixed journey stage: hidden over the question header, revealed in the stops */
+.journey-stage {
+  opacity: 0;
+  visibility: hidden;
+  transition:
+    opacity 250ms ease,
+    visibility 250ms ease;
+}
+
+.journey-stage.is-visible {
+  opacity: 1;
+  visibility: visible;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .journey-stage {
+    transition: none;
+  }
+}

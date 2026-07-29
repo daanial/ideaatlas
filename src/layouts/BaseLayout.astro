@@ -1,0 +1,80 @@
+---
+import "../styles/tokens.css";
+
+interface Props {
+  title: string;
+  description?: string;
+  ogImage?: string;
+  accent?: string;
+}
+
+const {
+  title,
+  description = "Idea Atlas — six-minute illustrated journeys through the connections that made the world.",
+  ogImage,
+  accent = "#9C3B22",
+} = Astro.props;
+const canonical = new URL(Astro.url.pathname, Astro.site);
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    <link rel="canonical" href={canonical} />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content={canonical} />
+    {ogImage && <meta property="og:image" content={new URL(ogImage, Astro.site)} />}
+    <meta name="theme-color" content="#12100E" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  </head>
+  <body>
+    <a
+      href="#main"
+      class="sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-4 focus:z-50 focus:bg-plate focus:px-3 focus:py-2 focus:text-vitrine"
+      >Skip to content</a
+    >
+    <header class="border-b border-muted/30 px-4 py-4 md:px-8">
+      <div class="mx-auto flex max-w-6xl items-baseline justify-between gap-4">
+        <a
+          href="/"
+          class="font-display text-xl tracking-tight text-plate no-underline hover:text-plate"
+          >Idea Atlas</a
+        >
+        <nav
+          class="flex gap-5 font-mono text-[11px] uppercase tracking-[0.08em]"
+          aria-label="Primary"
+        >
+          <a href="/method" class="text-muted no-underline hover:text-plate">Method</a>
+          <a href="/about" class="text-muted no-underline hover:text-plate">About</a>
+          <a href="/random" class="text-muted no-underline hover:text-plate">Random</a>
+        </nav>
+      </div>
+    </header>
+    <main id="main" style={`--accent: ${accent}`}>
+      <slot />
+    </main>
+    <footer class="mt-20 border-t border-muted/30 px-4 py-10 md:px-8">
+      <div
+        class="mx-auto flex max-w-6xl flex-col gap-3 text-sm text-muted md:flex-row md:items-end md:justify-between"
+      >
+        <p>
+          <span class="font-display text-plate">Idea Atlas</span>
+          — a Cubexic product.
+        </p>
+        <p class="font-mono text-[11px] uppercase tracking-[0.08em]">
+          <a href="https://cubexic.com" class="text-muted no-underline hover:text-plate"
+            >cubexic.com</a
+          >
+          ·
+          <a href="/method" class="text-muted no-underline hover:text-plate">How we source</a>
+        </p>
+      </div>
+    </footer>
+  </body>
+</html>

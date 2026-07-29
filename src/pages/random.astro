@@ -1,0 +1,31 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import { getPublishedJourneys } from "../lib/journeys";
+
+const journeys = await getPublishedJourneys();
+const slugs = journeys.map((j) => j.data.slug);
+const fallback = slugs[0] ?? "";
+---
+<BaseLayout title="Random journey — Idea Atlas">
+  <section class="mx-auto max-w-xl px-4 py-24 text-center md:px-8">
+    <p class="kicker mb-4">Surprise thread</p>
+    <h1 class="font-display text-3xl text-plate">Picking a journey…</h1>
+    <p class="mt-4 text-muted">If nothing happens, choose one below.</p>
+    <ul class="mt-8 list-none space-y-3 p-0 text-left">
+      {journeys.map((j) => (
+        <li>
+          <a href={`/j/${j.data.slug}`} class="text-plate no-underline hover:text-[color:var(--accent)]">
+            {j.data.question}
+          </a>
+        </li>
+      ))}
+    </ul>
+  </section>
+  <script define:vars={{ slugs, fallback }}>
+    const list = Array.isArray(slugs) ? slugs : [];
+    const pick = list.length
+      ? list[Math.floor(Math.random() * list.length)]
+      : fallback;
+    if (pick) window.location.replace("/j/" + pick);
+  </script>
+</BaseLayout>

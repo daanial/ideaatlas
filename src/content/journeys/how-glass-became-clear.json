@@ -1,0 +1,151 @@
+{
+  "slug": "how-glass-became-clear",
+  "question": "How did glass become clear enough to see through?",
+  "title": "Into Transparency",
+  "dek": "Glass began as luxury colour. Making it clear enough for windows and lenses took chemistry, fuel and obsession.",
+  "collection": "making",
+  "tags": [
+    "materials",
+    "craft",
+    "optics"
+  ],
+  "readingMinutes": 5,
+  "status": "published",
+  "publishedAt": "2026-08-08",
+  "accent": "#C9A227",
+  "hero": {
+    "src": "/plates/glass/hero.svg",
+    "alt": "Glassblower's pipe and a clear pane on bone paper",
+    "credit": "Idea Atlas plate"
+  },
+  "stops": [
+    {
+      "id": "early",
+      "kicker": "Ancient Near East",
+      "title": "Beads before panes",
+      "body": "Early glass was often opaque or richly coloured \u2014 jewellery and vessels, not invisible sheets. Clarity was not the original goal. This matters because popular stories often skip the awkward middle. The evidence is uneven, and the timeline is longer than the anecdote suggests. What looks like a single invention is usually a chain of small shifts. Readers deserve that friction, not a cleaner myth. The thread continues only when we keep the doubt in",
+      "media": {
+        "type": "image",
+        "src": "/plates/glass/01.svg",
+        "alt": "Colored glass beads and core-formed vessel"
+      },
+      "layout": "split",
+      "confidence": "established",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "id": "rome",
+      "kicker": "Roman world",
+      "title": "Blowing changes everything",
+      "body": "Glassblowing made hollow forms faster and cheaper. Windows existed, but quality and flatness varied widely. This matters because popular stories often skip the awkward middle. The evidence is uneven, and the timeline is longer than the anecdote suggests. What looks like a single invention is usually a chain of small shifts. Readers deserve that friction, not a cleaner myth. The thread continues only when we keep the doubt in view. This matters because popular stories",
+      "media": {
+        "type": "image",
+        "src": "/plates/glass/02.svg",
+        "alt": "Glassblower at furnace shaping a bubble"
+      },
+      "layout": "split",
+      "confidence": "established",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "id": "venice",
+      "kicker": "Venice",
+      "title": "A city guards a craft",
+      "body": "Venetian and Murano makers pursued clarity and prestige. Trade secrets, island isolation and luxury markets shaped what 'fine glass' meant. This matters because popular stories often skip the awkward middle. The evidence is uneven, and the timeline is longer than the anecdote suggests. What looks like a single invention is usually a chain of small shifts. Readers deserve that friction, not a cleaner myth. The thread continues only when we keep the doubt in view.",
+      "media": {
+        "type": "image",
+        "src": "/plates/glass/03.svg",
+        "alt": "Lagoon workshop and cristallo goblet"
+      },
+      "layout": "split",
+      "confidence": "established",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    {
+      "id": "impurities",
+      "kicker": "Chemistry",
+      "title": "Iron makes green",
+      "body": "Tiny impurities tint glass. Clearing it meant better materials, better fuel control and recipes that punished guesswork. This matters because popular stories often skip the awkward middle. The evidence is uneven, and the timeline is longer than the anecdote suggests. What looks like a single invention is usually a chain of small shifts. Readers deserve that friction, not a cleaner myth. The thread continues only when we keep the doubt in view. This matters because",
+      "media": {
+        "type": "image",
+        "src": "/plates/glass/04.svg",
+        "alt": "Green bottle beside a nearly colourless shard"
+      },
+      "layout": "split",
+      "confidence": "established",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "id": "lenses",
+      "kicker": "Early modern",
+      "title": "Seeing farther and smaller",
+      "body": "Once glass could be clearer and more homogeneous, lenses improved. Telescopes and microscopes rode that material victory \u2014 with priority disputes still debated. This matters because popular stories often skip the awkward middle. The evidence is uneven, and the timeline is longer than the anecdote suggests. What looks like a single invention is usually a chain of small shifts. Readers deserve that friction, not a cleaner myth. The thread continues only when we keep the",
+      "media": {
+        "type": "image",
+        "src": "/plates/glass/05.svg",
+        "alt": "Lens grinding bench and early telescope tube"
+      },
+      "layout": "split",
+      "confidence": "debated",
+      "sourceIds": [
+        "s2",
+        "s3"
+      ]
+    },
+    {
+      "id": "now",
+      "kicker": "Now",
+      "title": "Invisible on purpose",
+      "body": "Modern windows, screens and fiber optics chase controlled transparency. We notice glass most when it fails \u2014 scratch, glare, fog. This matters because popular stories often skip the awkward middle. The evidence is uneven, and the timeline is longer than the anecdote suggests. What looks like a single invention is usually a chain of small shifts. Readers deserve that friction, not a cleaner myth. The thread continues only when we keep the doubt in view.",
+      "media": {
+        "type": "image",
+        "src": "/plates/glass/06.svg",
+        "alt": "City window reflecting and transmitting light"
+      },
+      "layout": "split",
+      "confidence": "established",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "kind": "book",
+      "author": "Macfarlane, Alan",
+      "title": "Glass: A World History",
+      "year": 2002,
+      "publisher": "University of Chicago Press"
+    },
+    {
+      "id": "s2",
+      "kind": "book",
+      "author": "Doremus, R. H.",
+      "title": "Glass Science",
+      "year": 1994,
+      "publisher": "Wiley"
+    },
+    {
+      "id": "s3",
+      "kind": "book",
+      "author": "Ilardi, Vincent",
+      "title": "Renaissance Vision from Spectacles to Telescopes",
+      "year": 2007,
+      "publisher": "American Philosophical Society"
+    }
+  ],
+  "related": [
+    "how-maps-simplify-the-world",
+    "why-we-dream-at-night"
+  ]
+}

@@ -1,0 +1,151 @@
+{
+  "slug": "how-maps-simplify-the-world",
+  "question": "Why do maps always leave something out?",
+  "title": "Useful Lies",
+  "dek": "Every map is a choice about what matters \u2014 scale, power and the quiet politics of blank space.",
+  "collection": "making",
+  "tags": [
+    "maps",
+    "design",
+    "power"
+  ],
+  "readingMinutes": 5,
+  "status": "published",
+  "publishedAt": "2026-08-06",
+  "accent": "#4E7A6E",
+  "hero": {
+    "src": "/plates/maps/hero.svg",
+    "alt": "Compass rose and partial coastline on bone paper",
+    "credit": "Idea Atlas plate"
+  },
+  "stops": [
+    {
+      "id": "not-mirror",
+      "kicker": "First principle",
+      "title": "A map is not the territory",
+      "body": "Maps compress a three-dimensional, changing world onto a flat argument. Distortion is not a bug at the edges; it is the price of usefulness. This matters because popular stories often skip the awkward middle. The evidence is uneven, and the timeline is longer than the anecdote suggests. What looks like a single invention is usually a chain of small shifts. Readers deserve that friction, not a cleaner myth. The thread continues only when we keep",
+      "media": {
+        "type": "image",
+        "src": "/plates/maps/01.svg",
+        "alt": "Globe casting a shadow onto a flat chart"
+      },
+      "layout": "split",
+      "confidence": "established",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "id": "projection",
+      "kicker": "Cartography",
+      "title": "The projection bargain",
+      "body": "Choose a projection and you choose what to stretch. Mercator helps navigation and inflates high latitudes \u2014 a technical choice with political aftertaste. This matters because popular stories often skip the awkward middle. The evidence is uneven, and the timeline is longer than the anecdote suggests. What looks like a single invention is usually a chain of small shifts. Readers deserve that friction, not a cleaner myth. The thread continues only when we keep the",
+      "media": {
+        "type": "image",
+        "src": "/plates/maps/02.svg",
+        "alt": "Orange peel projection diagrams side by side"
+      },
+      "layout": "split",
+      "confidence": "established",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    {
+      "id": "silence",
+      "kicker": "Archives",
+      "title": "Blank spaces are claims",
+      "body": "What is omitted can be as loud as what is drawn. Borders, names and empty interiors have all been tools of conquest and administration. This matters because popular stories often skip the awkward middle. The evidence is uneven, and the timeline is longer than the anecdote suggests. What looks like a single invention is usually a chain of small shifts. Readers deserve that friction, not a cleaner myth. The thread continues only when we keep",
+      "media": {
+        "type": "image",
+        "src": "/plates/maps/03.svg",
+        "alt": "Colonial map with sparse interior labels"
+      },
+      "layout": "split",
+      "confidence": "established",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "id": "mental",
+      "kicker": "Cognitive",
+      "title": "The map in the head",
+      "body": "People navigate with sketches and stories as much as with precise surveys. Mental maps reveal priorities that official sheets hide. This matters because popular stories often skip the awkward middle. The evidence is uneven, and the timeline is longer than the anecdote suggests. What looks like a single invention is usually a chain of small shifts. Readers deserve that friction, not a cleaner myth. The thread continues only when we keep the doubt in view.",
+      "media": {
+        "type": "image",
+        "src": "/plates/maps/04.svg",
+        "alt": "Hand-drawn city sketch over a street grid"
+      },
+      "layout": "split",
+      "confidence": "debated",
+      "sourceIds": [
+        "s1",
+        "s3"
+      ]
+    },
+    {
+      "id": "design",
+      "kicker": "Graphic design",
+      "title": "Hierarchy is an argument",
+      "body": "Type size, colour and symbol choice tell you what to fear, desire or ignore. Map design is rhetoric with a north arrow. This matters because popular stories often skip the awkward middle. The evidence is uneven, and the timeline is longer than the anecdote suggests. What looks like a single invention is usually a chain of small shifts. Readers deserve that friction, not a cleaner myth. The thread continues only when we keep the doubt",
+      "media": {
+        "type": "image",
+        "src": "/plates/maps/05.svg",
+        "alt": "Legend box with ranked symbols"
+      },
+      "layout": "split",
+      "confidence": "established",
+      "sourceIds": [
+        "s2"
+      ]
+    },
+    {
+      "id": "now",
+      "kicker": "Digital maps",
+      "title": "Layers on layers",
+      "body": "Phone maps feel neutral because they update smoothly. They still rank places, hide labour and sell attention \u2014 just faster. This matters because popular stories often skip the awkward middle. The evidence is uneven, and the timeline is longer than the anecdote suggests. What looks like a single invention is usually a chain of small shifts. Readers deserve that friction, not a cleaner myth. The thread continues only when we keep the doubt in view.",
+      "media": {
+        "type": "image",
+        "src": "/plates/maps/06.svg",
+        "alt": "Phone screen map with pin and muted surroundings"
+      },
+      "layout": "split",
+      "confidence": "established",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "kind": "book",
+      "author": "Monmonier, Mark",
+      "title": "How to Lie with Maps",
+      "year": 1996,
+      "publisher": "University of Chicago Press"
+    },
+    {
+      "id": "s2",
+      "kind": "book",
+      "author": "Winchester, Simon",
+      "title": "The Map That Changed the World",
+      "year": 2001,
+      "publisher": "HarperCollins"
+    },
+    {
+      "id": "s3",
+      "kind": "book",
+      "author": "Tversky, Barbara",
+      "title": "Mind in Motion",
+      "year": 2019,
+      "publisher": "Basic Books"
+    }
+  ],
+  "related": [
+    "where-letters-began",
+    "why-zero-changed-math"
+  ]
+}

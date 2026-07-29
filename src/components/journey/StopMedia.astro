@@ -1,0 +1,24 @@
+---
+interface Props {
+  src: string;
+  alt: string;
+  caption?: string;
+  plate?: boolean;
+  active?: boolean;
+}
+const { src, alt, caption, plate = true } = Astro.props;
+---
+<div class="journey-media-frame" data-media-src={src}>
+  <figure class={`${plate ? "plate" : ""} m-0 h-full`}>
+    <img
+      class="journey-media-img max-h-[70svh] w-full object-contain md:max-h-[85svh]"
+      src={src}
+      alt={alt}
+      width="1200"
+      height="900"
+      loading="lazy"
+      decoding="async"
+    />
+    {caption && <figcaption class="kicker mt-2">{caption}</figcaption>}
+  </figure>
+</div>

@@ -1,0 +1,38 @@
+---
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import JourneyCard from "../../components/shelf/JourneyCard.astro";
+import { getPublishedJourneys, COLLECTION_LABELS } from "../../lib/journeys";
+
+export async function getStaticPaths() {
+  const journeys = await getPublishedJourneys();
+  const collections = [...new Set(journeys.map((j) => j.data.collection))];
+  return collections.map((collection) => ({
+    params: { collection },
+    props: {
+      journeys: journeys.filter((j) => j.data.collection === collection),
+      collection,
+    },
+  }));
+}
+
+const { journeys, collection } = Astro.props;
+const label = COLLECTION_LABELS[collection] ?? collection;
+---
+
+<BaseLayout title={`${label} — Idea Atlas`} description={`Journeys in ${label}.`}>
+  <section class="mx-auto max-w-6xl px-4 py-16 md:px-8 md:py-20">
+    <p class="kicker mb-4">Collection</p>
+    <h1 class="font-display m-0 text-4xl tracking-tight text-plate md:text-5xl">{label}</h1>
+    <p class="mt-4 max-w-xl text-muted">
+      Keep wandering — every journey here links onward when it can.
+    </p>
+    <div class="mt-14 grid gap-14 md:grid-cols-2 md:gap-x-12 md:gap-y-16">
+      {journeys.map((j) => (
+        <JourneyCard journey={j} />
+      ))}
+    </div>
+    <p class="mt-14">
+      <a href="/" class="kicker text-[color:var(--accent)] no-underline hover:underline">← Back to the shelf</a>
+    </p>
+  </section>
+</BaseLayout>

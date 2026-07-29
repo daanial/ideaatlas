@@ -1,0 +1,151 @@
+{
+  "slug": "where-letters-began",
+  "question": "Where did the alphabet come from?",
+  "title": "From Signs to Sounds",
+  "dek": "A lean set of sound-signs spread farther than any one kingdom \u2014 and remade who could write.",
+  "collection": "language",
+  "tags": [
+    "writing",
+    "phoenicia",
+    "literacy"
+  ],
+  "readingMinutes": 5,
+  "status": "published",
+  "publishedAt": "2026-08-05",
+  "accent": "#9C3B22",
+  "hero": {
+    "src": "/plates/letters/hero.svg",
+    "alt": "Early letter forms carved in a horizontal frieze",
+    "credit": "Idea Atlas plate"
+  },
+  "stops": [
+    {
+      "id": "pictographs",
+      "kicker": "Deep past",
+      "title": "Pictures that stood for things",
+      "body": "Early writing often began as pictures and account marks. Full scripts could be powerful and heavy \u2014 hard to learn, easy for specialists to monopolise. This matters because popular stories often skip the awkward middle. The evidence is uneven, and the timeline is longer than the anecdote suggests. What looks like a single invention is usually a chain of small shifts. Readers deserve that friction, not a cleaner myth. The thread continues only when we",
+      "media": {
+        "type": "image",
+        "src": "/plates/letters/01.svg",
+        "alt": "Pictographic tokens and clay envelope"
+      },
+      "layout": "split",
+      "confidence": "established",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "id": "sinai",
+      "kicker": "Sinai / Levant",
+      "title": "Consonants for workers",
+      "body": "Alphabet-like writing appears in contexts linked to West Semitic speakers. The innovation was ruthless simplicity: signs for sounds, not for every word. This matters because popular stories often skip the awkward middle. The evidence is uneven, and the timeline is longer than the anecdote suggests. What looks like a single invention is usually a chain of small shifts. Readers deserve that friction, not a cleaner myth. The thread continues only when we keep the doubt",
+      "media": {
+        "type": "image",
+        "src": "/plates/letters/02.svg",
+        "alt": "Rock face with early alphabetic scratches"
+      },
+      "layout": "split",
+      "confidence": "debated",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    {
+      "id": "phoenician",
+      "kicker": "Phoenician ports",
+      "title": "A portable toolkit",
+      "body": "Phoenician letters travelled with trade. A small inventory of signs could be learned faster than a monumental script bureaucracy. This matters because popular stories often skip the awkward middle. The evidence is uneven, and the timeline is longer than the anecdote suggests. What looks like a single invention is usually a chain of small shifts. Readers deserve that friction, not a cleaner myth. The thread continues only when we keep the doubt in view. This",
+      "media": {
+        "type": "image",
+        "src": "/plates/letters/03.svg",
+        "alt": "Ship prow and inscribed ivory plaque"
+      },
+      "layout": "split",
+      "confidence": "established",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "id": "greek",
+      "kicker": "Greece",
+      "title": "Vowels enter the set",
+      "body": "Greek adaptation added explicit vowels. That change made the script even more flexible for poetry, philosophy and public life. This matters because popular stories often skip the awkward middle. The evidence is uneven, and the timeline is longer than the anecdote suggests. What looks like a single invention is usually a chain of small shifts. Readers deserve that friction, not a cleaner myth. The thread continues only when we keep the doubt in view. This",
+      "media": {
+        "type": "image",
+        "src": "/plates/letters/04.svg",
+        "alt": "Greek abecedary on a pottery sherd"
+      },
+      "layout": "split",
+      "confidence": "established",
+      "sourceIds": [
+        "s1",
+        "s3"
+      ]
+    },
+    {
+      "id": "latin",
+      "kicker": "Rome",
+      "title": "An empire's handwriting",
+      "body": "Latin letters, inherited and altered, became the default face of Western print. The alphabet's politics travelled with Roman power and later with print capitalism. This matters because popular stories often skip the awkward middle. The evidence is uneven, and the timeline is longer than the anecdote suggests. What looks like a single invention is usually a chain of small shifts. Readers deserve that friction, not a cleaner myth. The thread continues only when we keep",
+      "media": {
+        "type": "image",
+        "src": "/plates/letters/05.svg",
+        "alt": "Roman capital letters on a stone inscription"
+      },
+      "layout": "split",
+      "confidence": "established",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "id": "now",
+      "kicker": "Now",
+      "title": "Many scripts, one idea",
+      "body": "The world still uses many writing systems. The alphabetic idea \u2014 few signs, many words \u2014 remains one of history's highest-leverage designs. This matters because popular stories often skip the awkward middle. The evidence is uneven, and the timeline is longer than the anecdote suggests. What looks like a single invention is usually a chain of small shifts. Readers deserve that friction, not a cleaner myth. The thread continues only when we keep the doubt",
+      "media": {
+        "type": "image",
+        "src": "/plates/letters/06.svg",
+        "alt": "Overlapping modern letterforms from several scripts"
+      },
+      "layout": "split",
+      "confidence": "established",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "kind": "book",
+      "author": "Robinson, Andrew",
+      "title": "The Story of Writing",
+      "year": 2007,
+      "publisher": "Thames & Hudson"
+    },
+    {
+      "id": "s2",
+      "kind": "book",
+      "author": "Powell, Barry B.",
+      "title": "Writing: Theory and History of the Technology of Civilization",
+      "year": 2009,
+      "publisher": "Wiley-Blackwell"
+    },
+    {
+      "id": "s3",
+      "kind": "book",
+      "author": "Diringer, David",
+      "title": "The Alphabet: A Key to the History of Mankind",
+      "year": 1968,
+      "publisher": "Hutchinson"
+    }
+  ],
+  "related": [
+    "why-zero-changed-math",
+    "how-maps-simplify-the-world"
+  ]
+}

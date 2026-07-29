@@ -1,0 +1,151 @@
+{
+  "slug": "why-the-week-has-seven-days",
+  "question": "Why does the week have seven days?",
+  "title": "Seven Named Days",
+  "dek": "A planetary count from ancient astronomy became the rhythm of work, rest and worship.",
+  "collection": "belief",
+  "tags": [
+    "time",
+    "ritual",
+    "astronomy"
+  ],
+  "readingMinutes": 5,
+  "status": "published",
+  "publishedAt": "2026-08-02",
+  "accent": "#4E7A6E",
+  "hero": {
+    "src": "/plates/week/hero.svg",
+    "alt": "Seven planetary discs arranged in a circle on bone paper",
+    "credit": "Idea Atlas plate"
+  },
+  "stops": [
+    {
+      "id": "sky-count",
+      "kicker": "Babylon",
+      "title": "Counting the wanderers",
+      "body": "People watching the sky named seven bodies that moved against the stars: Sun, Moon and five planets. That count is older than the modern week, and it is one root of why seven felt complete. This matters because popular stories often skip the awkward middle. The evidence is uneven, and the timeline is longer than the anecdote suggests. What looks like a single invention is usually a chain of small shifts. Readers deserve that friction,",
+      "media": {
+        "type": "image",
+        "src": "/plates/week/01.svg",
+        "alt": "Seven planetary symbols etched in a circular diagram"
+      },
+      "layout": "split",
+      "confidence": "established",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "id": "jewish-cycle",
+      "kicker": "Levant",
+      "title": "A cycle of sacred rest",
+      "body": "Hebrew scripture frames creation in seven days ending in Sabbath rest. Whatever its exact historical formation, that cycle made seven a moral and social unit, not only an astronomical one. This matters because popular stories often skip the awkward middle. The evidence is uneven, and the timeline is longer than the anecdote suggests. What looks like a single invention is usually a chain of small shifts. Readers deserve that friction, not a cleaner myth. The",
+      "media": {
+        "type": "image",
+        "src": "/plates/week/02.svg",
+        "alt": "Lamp and folded cloth suggesting a day of rest"
+      },
+      "layout": "split",
+      "confidence": "established",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    {
+      "id": "rome-adopts",
+      "kicker": "Rome",
+      "title": "Rome learns the seven-day beat",
+      "body": "The seven-day week spread through the Roman world alongside planetary hour schemes and later Christian practice. It competed with older nundinal rhythms before becoming ordinary. This matters because popular stories often skip the awkward middle. The evidence is uneven, and the timeline is longer than the anecdote suggests. What looks like a single invention is usually a chain of small shifts. Readers deserve that friction, not a cleaner myth. The thread continues only when we",
+      "media": {
+        "type": "image",
+        "src": "/plates/week/03.svg",
+        "alt": "Roman street scene with sundial and market stalls"
+      },
+      "layout": "split",
+      "confidence": "established",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "id": "names",
+      "kicker": "Latin West",
+      "title": "Gods in the weekday names",
+      "body": "English Thursday and Saturday still carry Norse and Roman gods. The names are fossils of a sky religion glued onto a civic timetable. This matters because popular stories often skip the awkward middle. The evidence is uneven, and the timeline is longer than the anecdote suggests. What looks like a single invention is usually a chain of small shifts. Readers deserve that friction, not a cleaner myth. The thread continues only when we keep the",
+      "media": {
+        "type": "image",
+        "src": "/plates/week/04.svg",
+        "alt": "Weekday names lettered beside planetary emblems"
+      },
+      "layout": "split",
+      "confidence": "established",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "id": "industrial",
+      "kicker": "19th c.",
+      "title": "Factories need a shared clock",
+      "body": "Industrial work did not invent the week, but it hardened it. Shared rest days and payroll cycles made seven days a labour technology as much as a liturgy. This matters because popular stories often skip the awkward middle. The evidence is uneven, and the timeline is longer than the anecdote suggests. What looks like a single invention is usually a chain of small shifts. Readers deserve that friction, not a cleaner myth. The thread continues",
+      "media": {
+        "type": "image",
+        "src": "/plates/week/05.svg",
+        "alt": "Factory gates and a punched time card"
+      },
+      "layout": "split",
+      "confidence": "debated",
+      "sourceIds": [
+        "s1",
+        "s3"
+      ]
+    },
+    {
+      "id": "now",
+      "kicker": "Today",
+      "title": "Still seven, almost everywhere",
+      "body": "Most of the planet now lives inside a seven-day week, even where Sabbath meanings differ. The form outlived many of the beliefs that first made it feel inevitable. This matters because popular stories often skip the awkward middle. The evidence is uneven, and the timeline is longer than the anecdote suggests. What looks like a single invention is usually a chain of small shifts. Readers deserve that friction, not a cleaner myth. The thread continues",
+      "media": {
+        "type": "image",
+        "src": "/plates/week/06.svg",
+        "alt": "Global calendar grid with seven columns highlighted"
+      },
+      "layout": "split",
+      "confidence": "established",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "kind": "book",
+      "author": "Zerubavel, Eviatar",
+      "title": "The Seven Day Circle: The History and Meaning of the Week",
+      "year": 1985,
+      "publisher": "Free Press"
+    },
+    {
+      "id": "s2",
+      "kind": "book",
+      "author": "Richards, E. G.",
+      "title": "Mapping Time: The Calendar and Its History",
+      "year": 1998,
+      "publisher": "Oxford University Press"
+    },
+    {
+      "id": "s3",
+      "kind": "paper",
+      "author": "Thompson, E. P.",
+      "title": "Time, Work-Discipline, and Industrial Capitalism",
+      "year": 1967,
+      "publisher": "Past & Present"
+    }
+  ],
+  "related": [
+    "how-coffee-rewired-the-day",
+    "the-story-of-sugar"
+  ]
+}

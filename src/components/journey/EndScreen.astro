@@ -1,0 +1,84 @@
+---
+import type { CollectionEntry } from "astro:content";
+
+interface Source {
+  id: string;
+  kind: string;
+  author: string;
+  title: string;
+  year: number;
+  publisher?: string;
+  url?: string;
+}
+
+interface Props {
+  sources: Source[];
+  related: CollectionEntry<"journeys">[];
+  collection: string;
+  collectionLabel: string;
+}
+
+const { sources, related, collection, collectionLabel } = Astro.props;
+---
+<section id="end" class="border-t border-muted/30 px-4 py-20 md:px-8" aria-labelledby="end-title">
+  <div class="mx-auto max-w-3xl">
+    <p class="kicker mb-4">End of thread</p>
+    <h2 id="end-title" class="font-display m-0 text-3xl tracking-tight text-plate md:text-4xl">
+      That is the end of this thread
+    </h2>
+    <p class="mt-4 max-w-[62ch] text-muted">
+      Want more? Continue into a related journey, or wander the rest of {collectionLabel}.
+    </p>
+
+    {(related.length > 0 || collection) && (
+      <div class="mt-12">
+        <p class="kicker mb-5">Continue the thread</p>
+        <ul class="m-0 flex list-none flex-col gap-5 p-0">
+          {related.map((j) => (
+            <li>
+              <a
+                href={`/j/${j.data.slug}`}
+                class="font-display text-xl text-plate no-underline hover:text-[color:var(--accent)]"
+              >
+                {j.data.question}
+              </a>
+              <p class="mt-1 max-w-[62ch] text-sm text-muted">{j.data.dek}</p>
+            </li>
+          ))}
+          <li class="pt-1">
+            <a href={`/c/${collection}`} class="kicker text-[color:var(--accent)] no-underline hover:underline">
+              More in {collectionLabel} →
+            </a>
+          </li>
+        </ul>
+      </div>
+    )}
+
+    <div class="mt-16">
+      <h3 class="font-display text-2xl tracking-tight text-plate">Sources</h3>
+      <p class="mt-2 text-sm text-muted">
+        The bibliography is the closing argument.
+        <a href="/method" class="text-[color:var(--accent)] hover:underline">How we grade confidence →</a>
+      </p>
+      <ol class="mt-8 list-none space-y-5 p-0">
+        {sources.map((s, i) => (
+          <li id={`source-${s.id}`} class="border-t border-muted/20 pt-4 scroll-mt-24">
+            <p class="kicker mb-1">[{i + 1}] {s.kind}</p>
+            <p class="m-0 max-w-[62ch] text-plate/90">
+              {s.author}. <em>{s.title}</em>
+              {s.publisher ? `. ${s.publisher}` : ""}, {s.year}.
+              {s.url && (
+                <>
+                  {" "}
+                  <a href={s.url} class="break-all text-[color:var(--accent)]" rel="noopener noreferrer"
+                    >{s.url}</a
+                  >
+                </>
+              )}
+            </p>
+          </li>
+        ))}
+      </ol>
+    </div>
+  </div>
+</section>

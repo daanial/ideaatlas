@@ -1,0 +1,19 @@
+---
+interface Props {
+  confidence: "established" | "debated" | "legend";
+}
+const { confidence } = Astro.props;
+const label =
+  confidence === "debated"
+    ? "Historians disagree"
+    : confidence === "legend"
+      ? "Told as legend"
+      : "Established";
+const color =
+  confidence === "debated"
+    ? "text-verdigris border-verdigris/50"
+    : confidence === "legend"
+      ? "text-muted border-muted/40"
+      : "text-plate/80 border-plate/35";
+---
+<span class={`kicker inline-block border px-2 py-1 ${color}`}>{label}</span>

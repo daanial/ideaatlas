@@ -1,0 +1,151 @@
+{
+  "slug": "the-story-of-sugar",
+  "question": "How did sugar remake the modern world?",
+  "title": "Sweet Power",
+  "dek": "A luxury spice became a daily fuel \u2014 and a machine of plantations, empire and inequality.",
+  "collection": "history",
+  "tags": [
+    "empire",
+    "food",
+    "labour"
+  ],
+  "readingMinutes": 6,
+  "status": "published",
+  "publishedAt": "2026-08-03",
+  "accent": "#9C3B22",
+  "hero": {
+    "src": "/plates/sugar/hero.svg",
+    "alt": "Sugarcane stalk and conical sugar loaf on a bone plate",
+    "credit": "Idea Atlas plate"
+  },
+  "stops": [
+    {
+      "id": "cane",
+      "kicker": "New Guinea",
+      "title": "A grass people learned to squeeze",
+      "body": "Sugarcane was domesticated in New Guinea and carried through Asia long before Europe tasted refined white sugar. The plant travelled farther than any single empire. This matters because popular stories often skip the awkward middle. The evidence is uneven, and the timeline is longer than the anecdote suggests. What looks like a single invention is usually a chain of small shifts. Readers deserve that friction, not a cleaner myth. The thread continues only when we",
+      "media": {
+        "type": "image",
+        "src": "/plates/sugar/01.svg",
+        "alt": "Sugarcane plants drawn in botanical hatch"
+      },
+      "layout": "split",
+      "confidence": "established",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "id": "mediterranean",
+      "kicker": "Medieval Med.",
+      "title": "Crystal for the powerful",
+      "body": "In the medieval Mediterranean, sugar was medicine, spice and status. It was scarce enough that sweetness itself signalled rank. This matters because popular stories often skip the awkward middle. The evidence is uneven, and the timeline is longer than the anecdote suggests. What looks like a single invention is usually a chain of small shifts. Readers deserve that friction, not a cleaner myth. The thread continues only when we keep the doubt in view. This",
+      "media": {
+        "type": "image",
+        "src": "/plates/sugar/02.svg",
+        "alt": "Apothecary jars and a small sugar loaf"
+      },
+      "layout": "split",
+      "confidence": "established",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "id": "atlantic",
+      "kicker": "Atlantic world",
+      "title": "Plantations as machines",
+      "body": "Atlantic sugar plantations organised land, capital and enslaved labour into a continuous production system. The sweetness in tea cups was built on that machine. This matters because popular stories often skip the awkward middle. The evidence is uneven, and the timeline is longer than the anecdote suggests. What looks like a single invention is usually a chain of small shifts. Readers deserve that friction, not a cleaner myth. The thread continues only when we keep",
+      "media": {
+        "type": "image",
+        "src": "/plates/sugar/03.svg",
+        "alt": "Cane field and mill under a low horizon"
+      },
+      "layout": "split",
+      "confidence": "established",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    {
+      "id": "tea",
+      "kicker": "Britain",
+      "title": "Tea, sugar and the workday",
+      "body": "Cheap sugar sweetened tea and changed British diets. Historians argue over how directly that fuelled industrial labour, but the pairing is not accidental. This matters because popular stories often skip the awkward middle. The evidence is uneven, and the timeline is longer than the anecdote suggests. What looks like a single invention is usually a chain of small shifts. Readers deserve that friction, not a cleaner myth. The thread continues only when we keep the",
+      "media": {
+        "type": "image",
+        "src": "/plates/sugar/04.svg",
+        "alt": "Teacup beside a sugar bowl on a wooden table"
+      },
+      "layout": "split",
+      "confidence": "debated",
+      "sourceIds": [
+        "s1",
+        "s3"
+      ]
+    },
+    {
+      "id": "beet",
+      "kicker": "Europe",
+      "title": "Beet breaks a monopoly",
+      "body": "Sugar beet and new refining methods loosened cane's monopoly. Price and politics shifted again, but the habit of daily sweetness remained. This matters because popular stories often skip the awkward middle. The evidence is uneven, and the timeline is longer than the anecdote suggests. What looks like a single invention is usually a chain of small shifts. Readers deserve that friction, not a cleaner myth. The thread continues only when we keep the doubt in",
+      "media": {
+        "type": "image",
+        "src": "/plates/sugar/05.svg",
+        "alt": "Beet root cut open beside cane segments"
+      },
+      "layout": "split",
+      "confidence": "established",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "id": "now",
+      "kicker": "Now",
+      "title": "Hidden in almost everything",
+      "body": "Modern sweetness is industrial, cheap and often invisible in processed food. The plantation world changed form; the appetite did not disappear. This matters because popular stories often skip the awkward middle. The evidence is uneven, and the timeline is longer than the anecdote suggests. What looks like a single invention is usually a chain of small shifts. Readers deserve that friction, not a cleaner myth. The thread continues only when we keep the doubt in",
+      "media": {
+        "type": "image",
+        "src": "/plates/sugar/06.svg",
+        "alt": "Grocery aisle silhouettes with sugar crystals overlay"
+      },
+      "layout": "split",
+      "confidence": "established",
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "kind": "book",
+      "author": "Mintz, Sidney W.",
+      "title": "Sweetness and Power: The Place of Sugar in Modern History",
+      "year": 1985,
+      "publisher": "Viking"
+    },
+    {
+      "id": "s2",
+      "kind": "book",
+      "author": "Abbott, Elizabeth",
+      "title": "Sugar: A Bittersweet History",
+      "year": 2008,
+      "publisher": "Duckworth Overlook"
+    },
+    {
+      "id": "s3",
+      "kind": "book",
+      "author": "Walvin, James",
+      "title": "Sugar: The World Corrupted, From Slavery to Obesity",
+      "year": 2017,
+      "publisher": "Pegasus"
+    }
+  ],
+  "related": [
+    "how-coffee-rewired-the-day",
+    "why-the-week-has-seven-days"
+  ]
+}

@@ -1,0 +1,359 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import { getPublishedJourneys, COLLECTION_LABELS } from "../lib/journeys";
+
+const journeys = await getPublishedJourneys();
+const featured = journeys[0];
+const rest = journeys.slice(1);
+
+const GRADE_ORDER = ["established", "debated", "legend"] as const;
+const GRADE_LABEL: Record<(typeof GRADE_ORDER)[number], string> = {
+  established: "Established",
+  debated: "Debated",
+  legend: "Legend",
+};
+
+function gradesPresent(stops: { confidence: string }[]) {
+  const set = new Set(stops.map((s) => s.confidence));
+  return GRADE_ORDER.filter((g) => set.has(g));
+}
+
+const COLLECTION_ORDER = [
+  "history",
+  "belief",
+  "mind",
+  "science",
+  "language",
+  "making",
+] as const;
+
+const collectionTiles = COLLECTION_ORDER.map((key) => {
+  const inCollection = journeys.filter((j) => j.data.collection === key);
+  return { key, label: COLLECTION_LABELS[key], journeys: inCollection };
+}).filter((c) => c.journeys.length > 0);
+---
+
+<BaseLayout title="Idea Atlas — six-minute illustrated journeys">
+  {featured && (
+    <section class="hero-shelf" aria-labelledby="hero-title">
+      <div class="hero-shelf__stage">
+        <img
+          class="hero-shelf__art"
+          src="/hero/shelf-frame.avif"
+          alt=""
+          aria-hidden="true"
+          width="2096"
+          height="896"
+          loading="eager"
+          fetchpriority="high"
+          decoding="async"
+        />
+        <div class="hero-shelf__copy">
+          <p class="kicker hero-shelf__eyebrow">A Cubexic product</p>
+          <h1 id="hero-title" class="font-display hero-shelf__title">
+            One curious question.<em>Six minutes to explore it.</em>
+          </h1>
+          <p class="hero-shelf__dek">
+            A six-minute illustrated journey with real sources and visible confidence
+            grades — established, debated, or legend.
+          </p>
+          <a class="hero-shelf__cta" href={`/j/${featured.data.slug}`}>
+            Start the featured journey <span aria-hidden="true">→</span>
+          </a>
+          <p class="kicker hero-shelf__timing">
+            <svg viewBox="0 0 24 24" width="13" height="13" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M12 7v5l3.2 2" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+            Takes about {featured.data.readingMinutes} minutes
+          </p>
+        </div>
+        <a
+          class="hero-shelf__plate-link"
+          href={`/j/${featured.data.slug}`}
+          aria-label={`Read ${featured.data.question}`}
+        >
+          <img
+            src={featured.data.hero.src}
+            alt={featured.data.hero.alt}
+            width="900"
+            height="720"
+            loading="eager"
+            decoding="async"
+          />
+          <span class="hero-shelf__plate-frame">
+            <span class="kicker hero-shelf__plate-kicker">Featured journey</span>
+            <span class="font-display hero-shelf__plate-title">{featured.data.question}</span>
+            <span class="kicker hero-shelf__plate-stats">
+              {featured.data.stops.length} stops · {featured.data.readingMinutes} min
+            </span>
+            <span class="hero-shelf__plate-legend">
+              {gradesPresent(featured.data.stops).map((g) => (
+                <span class="hero-shelf__legend-item">
+                  <span class="hero-shelf__legend-dot" data-grade={g}></span>
+                  {GRADE_LABEL[g]}
+                </span>
+              ))}
+            </span>
+          </span>
+        </a>
+      </div>
+    </section>
+  )}
+
+  <nav class="ways" aria-label="Ways to keep exploring">
+    <p class="kicker ways__label">
+      <span aria-hidden="true">— —</span> Ways to keep exploring <span aria-hidden="true">— —</span>
+    </p>
+    <ul class="ways__list">
+      <li>
+        <a href="#pick-more">
+          <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="12" cy="12" r="9.25" fill="none" stroke="currentColor" stroke-width="1.2"/><path d="M12 7l1.6 3.4L17 12l-3.4 1.6L12 17l-1.6-3.4L7 12l3.4-1.6z" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linejoin="round"/></svg>
+          <span>
+            <strong class="font-display">More Journeys</strong>
+            <small>Jump to another question</small>
+          </span>
+        </a>
+      </li>
+      <li>
+        <a href="#collections">
+          <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M4 5.5A1.5 1.5 0 0 1 5.5 4H11v16H5.5A1.5 1.5 0 0 1 4 18.5z" fill="none" stroke="currentColor" stroke-width="1.2"/><path d="M20 5.5A1.5 1.5 0 0 0 18.5 4H13v16h5.5a1.5 1.5 0 0 0 1.5-1.5z" fill="none" stroke="currentColor" stroke-width="1.2"/></svg>
+          <span>
+            <strong class="font-display">Collections</strong>
+            <small>Explore themed sets</small>
+          </span>
+        </a>
+      </li>
+      <li>
+        <a href="/random">
+          <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><rect x="4.5" y="4.5" width="15" height="15" rx="1" fill="none" stroke="currentColor" stroke-width="1.2"/><circle cx="9" cy="9" r="1.1" fill="currentColor"/><circle cx="15" cy="9" r="1.1" fill="currentColor"/><circle cx="9" cy="15" r="1.1" fill="currentColor"/><circle cx="15" cy="15" r="1.1" fill="currentColor"/><circle cx="12" cy="12" r="1.1" fill="currentColor"/></svg>
+          <span>
+            <strong class="font-display">Random Stop</strong>
+            <small>Surprise me</small>
+          </span>
+        </a>
+      </li>
+    </ul>
+  </nav>
+
+  {rest.length > 0 && (
+    <section id="pick-more" class="pick" aria-labelledby="pick-title">
+      <div class="pick__heading">
+        <p class="kicker">Start exploring</p>
+        <h2 id="pick-title" class="font-display">Pick another question.</h2>
+      </div>
+      <ul class="pick__list">
+        {rest.map((j) => (
+          <li>
+            <article class="pick-card">
+              <a
+                class="pick-card__link"
+                href={`/j/${j.data.slug}`}
+                aria-label={`Read ${j.data.question}`}
+              >
+                <span class="plate pick-card__plate">
+                  <img
+                    src={j.data.hero.src}
+                    alt={j.data.hero.alt}
+                    width="600"
+                    height="800"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </span>
+                <span class="pick-card__footer">
+                  <span class="font-display pick-card__title">{j.data.question}</span>
+                  <span class="kicker pick-card__meta">
+                    {j.data.stops.length} stops · {j.data.readingMinutes} min
+                  </span>
+                  <span class="pick-card__legend">
+                    {gradesPresent(j.data.stops).map((g) => (
+                      <span class="hero-shelf__legend-item" data-on="plate">
+                        <span class="hero-shelf__legend-dot" data-grade={g}></span>
+                        {GRADE_LABEL[g]}
+                      </span>
+                    ))}
+                  </span>
+                </span>
+              </a>
+            </article>
+          </li>
+        ))}
+      </ul>
+    </section>
+  )}
+
+  {collectionTiles.length > 0 && (
+    <section id="collections" class="collections" aria-labelledby="collections-title">
+      <div class="collections__heading">
+        <p class="kicker">A place for every kind of curiosity</p>
+        <h2 id="collections-title" class="font-display">Explore by collection.</h2>
+      </div>
+      <ul class="collections__list">
+        {collectionTiles.map((c) => (
+          <li>
+            <a class="collection-card" href={`/c/${c.key}`}>
+              <span class="plate collection-card__plate">
+                <img
+                  src={c.journeys[0].data.hero.src}
+                  alt=""
+                  aria-hidden="true"
+                  width="600"
+                  height="750"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </span>
+              <span class="font-display collection-card__title">{c.label}</span>
+              <span class="kicker collection-card__count">
+                {c.journeys.length} {c.journeys.length === 1 ? "journey" : "journeys"}
+              </span>
+            </a>
+          </li>
+        ))}
+      </ul>
+    </section>
+  )}
+
+  <section class="steps" aria-labelledby="steps-title">
+    <p class="kicker steps__label">
+      <span aria-hidden="true">— —</span> How it works <span aria-hidden="true">— —</span>
+    </p>
+    <h2 id="steps-title" class="sr-only">How Idea Atlas works</h2>
+    <ol class="steps__list">
+      <li>
+        <span class="steps__icon" aria-hidden="true">1</span>
+        <strong class="font-display">Pick a question</strong>
+        <p>Choose something that sparks your curiosity.</p>
+      </li>
+      <li>
+        <span class="steps__icon" aria-hidden="true">2</span>
+        <strong class="font-display">Take a six-minute journey</strong>
+        <p>Follow a chain of illustrated stops with real sources.</p>
+      </li>
+      <li>
+        <span class="steps__icon" aria-hidden="true">3</span>
+        <strong class="font-display">See how sure we are</strong>
+        <p>Each stop shows a confidence grade: established, debated, or legend.</p>
+      </li>
+    </ol>
+  </section>
+
+  <section class="manifesto" aria-label="Idea Atlas in one line">
+    <p class="font-display manifesto__quote">
+      “A calmer kind of knowledge.<br />Beautifully sourced. Six minutes at a time.”
+    </p>
+  </section>
+
+  <section class="stay-curious" aria-labelledby="stay-curious-title">
+    <div>
+      <h2 id="stay-curious-title" class="font-display">Stay curious.</h2>
+      <p>A new journey to explore, coming soon by email.</p>
+    </div>
+    <form class="stay-curious__form" onsubmit="return false">
+      <label class="sr-only" for="stay-curious-email">Email address</label>
+      <input
+        id="stay-curious-email"
+        type="email"
+        placeholder="Your email address"
+        disabled
+        aria-describedby="stay-curious-note"
+      />
+      <button type="submit" disabled>Notify me</button>
+    </form>
+    <p id="stay-curious-note" class="kicker stay-curious__note">Signup opens soon — not yet connected.</p>
+  </section>
+</BaseLayout>
+
+<style>
+  .hero-shelf { position: relative; background: var(--vitrine); border-bottom: 1px solid color-mix(in srgb, var(--muted) 30%, transparent); }
+  .hero-shelf__stage { width: min(100% - 2rem, 78rem); margin-inline: auto; padding-block: clamp(2.5rem, 7vw, 4rem); }
+  .hero-shelf__art { display: none; }
+  .hero-shelf__copy { max-width: 32rem; }
+  .hero-shelf__eyebrow { margin: 0 0 1rem; }
+  .hero-shelf__title { margin: 0; color: var(--plate); font-size: clamp(2.75rem, 8vw, 4rem); line-height: 0.98; letter-spacing: -0.03em; }
+  .hero-shelf__title em { display: block; margin-top: 0.35rem; color: var(--brass); font-size: 0.56em; font-style: italic; }
+  .hero-shelf__dek { max-width: 38ch; margin: 1.25rem 0 0; color: var(--muted); }
+  .hero-shelf__cta { display: inline-flex; align-items: center; gap: 0.75rem; margin-top: 1.75rem; padding: 0.9rem 1.5rem; background: var(--brass); color: var(--vitrine); font-family: var(--font-mono); font-size: 12px; letter-spacing: 0.06em; text-decoration: none; text-transform: uppercase; }
+  .hero-shelf__cta:hover { background: color-mix(in srgb, var(--brass) 82%, var(--plate)); }
+  .hero-shelf__timing { display: flex; align-items: center; gap: 0.5rem; margin-top: 1.1rem; }
+  .hero-shelf__plate-link { position: relative; display: block; aspect-ratio: 4 / 3; margin-top: 2.5rem; overflow: hidden; text-decoration: none; }
+  .hero-shelf__plate-link img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+  .hero-shelf__plate-frame { position: absolute; inset-inline: 0; bottom: 0; display: grid; gap: 0.45rem; padding: 1.1rem 1.25rem 1.35rem; background: linear-gradient(to top, color-mix(in srgb, var(--vitrine) 92%, transparent), transparent); }
+  .hero-shelf__plate-kicker { color: var(--brass); }
+  .hero-shelf__plate-title { margin: 0; color: var(--plate); font-size: clamp(1.35rem, 4vw, 1.7rem); line-height: 1.08; }
+  .hero-shelf__plate-stats { color: var(--muted); }
+  .hero-shelf__plate-legend { display: flex; flex-wrap: wrap; gap: 0.9rem; margin-top: 0.1rem; }
+  .hero-shelf__legend-item { display: inline-flex; align-items: center; gap: 0.4rem; color: var(--muted); font-family: var(--font-mono); font-size: 10px; letter-spacing: 0.06em; text-transform: uppercase; }
+  .hero-shelf__legend-item[data-on="plate"] { color: color-mix(in srgb, var(--vitrine) 60%, var(--plate)); }
+  .hero-shelf__legend-dot { width: 7px; height: 7px; flex: none; border-radius: 50%; }
+  .hero-shelf__legend-dot[data-grade="established"] { background: var(--plate); }
+  .hero-shelf__legend-dot[data-grade="debated"] { background: var(--verdigris); }
+  .hero-shelf__legend-dot[data-grade="legend"] { background: var(--muted); }
+
+  .ways { width: min(100% - 2rem, 78rem); margin-inline: auto; padding-block: clamp(2.5rem, 6vw, 3.5rem); border-bottom: 1px solid color-mix(in srgb, var(--muted) 30%, transparent); }
+  .ways__label { text-align: center; letter-spacing: 0.14em; }
+  .ways__label span { color: var(--brass); }
+  .ways__list { display: grid; gap: 1.75rem; margin: 2rem 0 0; padding: 0; list-style: none; }
+  .ways__list a { display: flex; align-items: center; gap: 1rem; color: var(--plate); text-decoration: none; }
+  .ways__list a:hover { color: var(--brass); }
+  .ways__list svg { flex: none; color: var(--brass); }
+  .ways__list strong { display: block; font-size: 1.05rem; font-weight: 400; }
+  .ways__list small { display: block; margin-top: 0.15rem; color: var(--muted); font-size: 0.85rem; }
+
+  .pick, .collections { width: min(100% - 2rem, 78rem); margin-inline: auto; padding-block: clamp(3rem, 7vw, 5rem); border-bottom: 1px solid color-mix(in srgb, var(--muted) 30%, transparent); }
+  .pick__heading, .collections__heading { margin-bottom: 2rem; }
+  .pick__heading h2, .collections__heading h2 { margin: 0.5rem 0 0; color: var(--plate); font-size: clamp(1.9rem, 4vw, 2.6rem); letter-spacing: -0.03em; }
+  .pick__list, .collections__list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.5rem; margin: 0; padding: 0; list-style: none; }
+
+  .pick-card__link { display: block; text-decoration: none; }
+  .pick-card__plate { display: block; aspect-ratio: 3 / 4; }
+  .pick-card__plate img { height: 100%; object-fit: cover; }
+  .pick-card__footer { display: grid; gap: 0.4rem; padding: 1rem 0 0; }
+  .pick-card__title { color: var(--plate); font-size: 1.15rem; line-height: 1.15; }
+  .pick-card__meta { color: var(--brass); }
+  .pick-card__legend { display: flex; flex-wrap: wrap; gap: 0.75rem; margin-top: 0.1rem; }
+  .pick-card__link:hover .pick-card__title { color: var(--brass); }
+
+  .collection-card { display: block; text-decoration: none; }
+  .collection-card__plate { display: block; aspect-ratio: 4 / 5; }
+  .collection-card__plate img { height: 100%; object-fit: cover; }
+  .collection-card__title { display: block; margin-top: 1rem; color: var(--plate); font-size: 1.4rem; letter-spacing: -0.02em; }
+  .collection-card__count { display: block; margin-top: 0.35rem; color: var(--muted); }
+  .collection-card:hover .collection-card__title { color: var(--brass); }
+
+  .steps { width: min(100% - 2rem, 78rem); margin-inline: auto; padding-block: clamp(3rem, 7vw, 5rem); border-bottom: 1px solid color-mix(in srgb, var(--muted) 30%, transparent); }
+  .steps__label { text-align: center; letter-spacing: 0.14em; }
+  .steps__label span { color: var(--brass); }
+  .steps__list { display: grid; gap: 2.25rem; margin: 2.25rem 0 0; padding: 0; list-style: none; text-align: center; }
+  .steps__icon { display: grid; place-items: center; width: 3rem; height: 3rem; margin: 0 auto 1rem; border: 1px solid color-mix(in srgb, var(--brass) 55%, transparent); border-radius: 50%; color: var(--brass); font-family: var(--font-mono); font-size: 1.1rem; }
+  .steps__list strong { display: block; color: var(--plate); font-size: 1.2rem; }
+  .steps__list p { max-width: 26ch; margin: 0.5rem auto 0; color: var(--muted); }
+
+  .manifesto { width: min(100% - 2rem, 50rem); margin-inline: auto; padding-block: clamp(3rem, 7vw, 5rem); text-align: center; border-bottom: 1px solid color-mix(in srgb, var(--muted) 30%, transparent); }
+  .manifesto__quote { margin: 0; color: var(--plate); font-size: clamp(1.5rem, 3.4vw, 2.1rem); font-style: italic; line-height: 1.35; }
+
+  .stay-curious { width: min(100% - 2rem, 78rem); margin-inline: auto; padding-block: clamp(3rem, 7vw, 4.5rem); }
+  .stay-curious h2 { margin: 0; color: var(--plate); font-size: clamp(1.75rem, 3.5vw, 2.25rem); }
+  .stay-curious p { max-width: 32ch; margin: 0.6rem 0 0; color: var(--muted); }
+  .stay-curious__form { display: flex; flex-wrap: wrap; gap: 0.75rem; margin-top: 1.5rem; }
+  .stay-curious__form input { flex: 1 1 16rem; min-width: 0; padding: 0.85rem 1rem; background: transparent; border: 1px solid color-mix(in srgb, var(--muted) 55%, transparent); color: var(--plate); font-family: var(--font-body); font-size: 1rem; }
+  .stay-curious__form input::placeholder { color: var(--muted); }
+  .stay-curious__form input:disabled { opacity: 0.6; }
+  .stay-curious__form button { padding: 0.85rem 1.5rem; background: color-mix(in srgb, var(--brass) 55%, var(--vitrine)); border: none; color: var(--vitrine); font-family: var(--font-mono); font-size: 12px; letter-spacing: 0.06em; text-transform: uppercase; cursor: not-allowed; }
+  .stay-curious__note { margin-top: 0.75rem; }
+
+  @media (min-width: 64rem) {
+    .hero-shelf__stage { position: relative; aspect-ratio: 2096 / 896; padding-block: 0; }
+    .hero-shelf__art { display: block; position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+    .hero-shelf__copy { position: absolute; top: 0; left: 0; z-index: 2; display: flex; height: 100%; width: 42%; flex-direction: column; justify-content: center; padding-left: clamp(0.5rem, 3vw, 2rem); }
+    .hero-shelf__plate-link { position: absolute; inset: 16.4% 29.9% 30.9% 43.3%; margin-top: 0; aspect-ratio: auto; }
+
+    .ways__list { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    .ways__list li:not(:last-child) a { border-right: 1px solid color-mix(in srgb, var(--muted) 30%, transparent); padding-right: 1.75rem; }
+
+    .pick__list { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+    .collections__list { grid-template-columns: repeat(6, minmax(0, 1fr)); }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .pick-card__link, .collection-card { transition: none; }
+  }
+</style>

@@ -1,0 +1,151 @@
+{
+  "slug": "why-zero-changed-math",
+  "question": "Why did inventing zero change mathematics?",
+  "title": "The Useful Nothing",
+  "dek": "A mark for absence became a number \u2014 and unlocked place value, algebra and computing.",
+  "collection": "science",
+  "tags": [
+    "math",
+    "india",
+    "ideas"
+  ],
+  "readingMinutes": 5,
+  "status": "published",
+  "publishedAt": "2026-08-04",
+  "accent": "#C9A227",
+  "hero": {
+    "src": "/plates/zero/hero.svg",
+    "alt": "A carved circular zero glyph centered on bone paper",
+    "credit": "Idea Atlas plate"
+  },
+  "stops": [
+    {
+      "id": "placeholder",
+      "kicker": "Babylon",
+      "title": "A gap in the clay",
+      "body": "Babylonian place notation sometimes marked an empty place. That was not yet zero as a number you could compute with, but it shows the problem: how do you write nothing in a position? This matters because popular stories often skip the awkward middle. The evidence is uneven, and the timeline is longer than the anecdote suggests. What looks like a single invention is usually a chain of small shifts. Readers deserve that friction, not a",
+      "media": {
+        "type": "image",
+        "src": "/plates/zero/01.svg",
+        "alt": "Cuneiform tablet with spacing marks"
+      },
+      "layout": "split",
+      "confidence": "established",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "id": "india",
+      "kicker": "India",
+      "title": "Zero becomes a number",
+      "body": "In India, mathematicians treated zero as a number with rules. That shift \u2014 from placeholder to object \u2014 is the hinge of the story. This matters because popular stories often skip the awkward middle. The evidence is uneven, and the timeline is longer than the anecdote suggests. What looks like a single invention is usually a chain of small shifts. Readers deserve that friction, not a cleaner myth. The thread continues only when we keep",
+      "media": {
+        "type": "image",
+        "src": "/plates/zero/02.svg",
+        "alt": "Palm leaf manuscript with circular numeral"
+      },
+      "layout": "split",
+      "confidence": "established",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    {
+      "id": "transmission",
+      "kicker": "Islamic world",
+      "title": "Carried west in books",
+      "body": "Scholars in the Islamic world transmitted and extended Indian numerals. Latin Europe later adopted them unevenly, with suspicion and convenience tangled together. This matters because popular stories often skip the awkward middle. The evidence is uneven, and the timeline is longer than the anecdote suggests. What looks like a single invention is usually a chain of small shifts. Readers deserve that friction, not a cleaner myth. The thread continues only when we keep the doubt",
+      "media": {
+        "type": "image",
+        "src": "/plates/zero/03.svg",
+        "alt": "Open Arabic manuscript beside an abacus"
+      },
+      "layout": "split",
+      "confidence": "established",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "id": "resistance",
+      "kicker": "Medieval Europe",
+      "title": "Fear of a dangerous sign",
+      "body": "Some European writers distrusted Arabic numerals and zero. The debate was practical and cultural: who controlled calculation, and what counted as legitimate knowledge? This matters because popular stories often skip the awkward middle. The evidence is uneven, and the timeline is longer than the anecdote suggests. What looks like a single invention is usually a chain of small shifts. Readers deserve that friction, not a cleaner myth. The thread continues only when we keep the",
+      "media": {
+        "type": "image",
+        "src": "/plates/zero/04.svg",
+        "alt": "Monastic counter board facing Hindu-Arabic figures"
+      },
+      "layout": "split",
+      "confidence": "debated",
+      "sourceIds": [
+        "s1",
+        "s3"
+      ]
+    },
+    {
+      "id": "algebra",
+      "kicker": "Early modern",
+      "title": "Equations need a nothing",
+      "body": "Algebra and analytic geometry thrive when absence is writable. Zero is quiet infrastructure for equations that reshape science. This matters because popular stories often skip the awkward middle. The evidence is uneven, and the timeline is longer than the anecdote suggests. What looks like a single invention is usually a chain of small shifts. Readers deserve that friction, not a cleaner myth. The thread continues only when we keep the doubt in view. This matters",
+      "media": {
+        "type": "image",
+        "src": "/plates/zero/05.svg",
+        "alt": "Coordinate axes crossing at a marked origin"
+      },
+      "layout": "split",
+      "confidence": "established",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "id": "bits",
+      "kicker": "Computing",
+      "title": "Off is also information",
+      "body": "Digital machines live on distinctions between states. Zero remains the everyday name for one side of that distinction. This matters because popular stories often skip the awkward middle. The evidence is uneven, and the timeline is longer than the anecdote suggests. What looks like a single invention is usually a chain of small shifts. Readers deserve that friction, not a cleaner myth. The thread continues only when we keep the doubt in view. This matters",
+      "media": {
+        "type": "image",
+        "src": "/plates/zero/06.svg",
+        "alt": "Punch card and binary digits in lithographic line"
+      },
+      "layout": "split",
+      "confidence": "established",
+      "sourceIds": [
+        "s2"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "kind": "book",
+      "author": "Kaplan, Robert",
+      "title": "The Nothing That Is: A Natural History of Zero",
+      "year": 1999,
+      "publisher": "Oxford University Press"
+    },
+    {
+      "id": "s2",
+      "kind": "book",
+      "author": "Seife, Charles",
+      "title": "Zero: The Biography of a Dangerous Idea",
+      "year": 2000,
+      "publisher": "Viking"
+    },
+    {
+      "id": "s3",
+      "kind": "book",
+      "author": "Ifrah, Georges",
+      "title": "The Universal History of Numbers",
+      "year": 2000,
+      "publisher": "John Wiley & Sons"
+    }
+  ],
+  "related": [
+    "where-letters-began",
+    "how-maps-simplify-the-world"
+  ]
+}
